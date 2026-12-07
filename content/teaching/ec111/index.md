@@ -74,6 +74,17 @@ Free temporary access runs until Sep 14, 2026. Registration help: [startstrong.c
 ---
 
 <details open>
+<summary><strong>Final Exam Practice</strong></summary>
+
+[Open the final exam practice set](/teaching/ec111/final-practice/). It has 383 multiple-choice questions and 62 problems on all the chapters on the final (Chapters 2 to 11 and 14 to 17), with an explanation for every answer and a worked solution for every problem. It uses the course password. The questions on the final are different from these, but they cover the same topics at the same level.
+
+If a question looks wrong or unclear, use the link under it or email oaltindag@bentley.edu with "EC111 practice" in the subject.
+
+</details>
+
+---
+
+<details>
 <summary><strong>Midterm 2 Practice</strong></summary>
 
 [Open the Midterm 2 practice set](/teaching/ec111/mt2-practice/). It has 189 multiple-choice questions and 27 problems on Chapters 6 to 10, with an explanation for every answer and a worked solution for every problem. It uses the course password. The Midterm 2 questions will be close to these. The set is available until the exam on Wednesday, November 11.
