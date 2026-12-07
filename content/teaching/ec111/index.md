@@ -113,6 +113,7 @@ Slides and notes for each chapter are posted here **after** we cover it in class
 | Ch 14: The Costs of Production | [PDF](/pdfs/teaching/EC111_slides/EC111_FA2026_Ch14_Slides.pdf) | [PDF](/pdfs/teaching/EC111_slides/EC111_FA2026_Ch14_Notes.pdf) | Handout 7 (costs of production): [questions](/pdfs/teaching/EC111_slides/EC111_FA2026_Handout07_Costs.pdf) · [answers](/pdfs/teaching/EC111_slides/EC111_FA2026_Handout07_Costs_Answers.pdf) |
 | Ch 15: Firms in Competitive Markets | [PDF](/pdfs/teaching/EC111_slides/EC111_FA2026_Ch15_Slides.pdf) | — | — |
 | Ch 16: Monopoly | [PDF](/pdfs/teaching/EC111_slides/EC111_FA2026_Ch16_Slides.pdf) | — | — |
+| Ch 17: Monopolistic Competition | [PDF](/pdfs/teaching/EC111_slides/EC111_FA2026_Ch17_Slides.pdf) | — | — |
 
 Later chapters follow the schedule below. Handouts and the mock exams appear here too.
 
